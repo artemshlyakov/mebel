@@ -7,3 +7,5 @@
 /* Keep the catalogue dropdown and all of its categories inside the viewport. */
 @media(min-width:761px){.mega-grid{height:min(68vh,640px);min-height:0;max-height:none;grid-template-rows:minmax(0,1fr)}.mega-list,.mega-body{min-height:0;overflow-y:auto}.mega-cat{padding:8px 20px}.mega-columns{align-items:start}.product-actions .iconbtn{flex-shrink:0}}
 @media(max-width:420px){.head-icon svg{width:20px;height:20px}.header-actions{gap:6px}.hero-content{max-width:75%}.category-tile{font-size:11px}.card-bottom .btn svg{width:16px;height:16px}.section-title{align-items:center}.section-title .more{white-space:nowrap}}
+/* The mobile filter panel must scroll independently of the page, with its apply action always within reach. */
+@media(max-width:760px){.filters.open{top:0;right:0;bottom:auto;height:100vh;height:100dvh;max-height:100vh;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain;scroll-behavior:auto;padding-bottom:24px}.filters.open>button[type=submit]{position:sticky;bottom:0;z-index:1;box-shadow:0 0 0 6px white}.filter-head{position:sticky;top:0;background:white;z-index:2;padding:8px 0}}
