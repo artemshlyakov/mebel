@@ -1,5 +1,5 @@
 // Источник демонстраций — исходный проект команды, не сторонний магазин.
-import {groups, rooms, demo} from '../data.mjs';
+import {groups, rooms, demo} from './data.mjs';
 export const config={brand:'Мебельная фабрика',name:'Владимир',city:'Владимир',phone:'',email:'',marketplace:'',demo:true};
 // Категория, подкатегория и уточняющие группы. Атрибуты не образуют дубликаты карточек.
 export const categories=[{id:'custom',name:'Мебель на заказ',pic:12,subs:['Шкафы на заказ','Кухни на заказ','Прихожие на заказ','Гардеробные на заказ','Встраиваемая мебель на заказ']},...groups];

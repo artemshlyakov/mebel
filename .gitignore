@@ -1,6 +1,0 @@
-storage/
-production-data/
-.env
-*.sqlite*
-*.zip
-node_modules/
