@@ -1,0 +1,1 @@
+{"name":"mebel-storefront-tests","version":"1.0.0","private":true,"scripts":{"test":"node regression.cjs && node interactions.cjs"},"devDependencies":{"playwright":"1.62.1"}}
