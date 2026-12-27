@@ -1,0 +1,11 @@
+.admin-counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:20px 0 32px}
+.admin-counts .panel{min-width:0;padding:16px;margin:0}
+.admin-counts h2{margin:8px 0 0;font-size:36px;font-variant-numeric:tabular-nums}
+.admin-image-settings{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.admin-image-settings>.form,.section-editor,.variant-editor{border:1px solid #d5cec2;border-radius:8px;padding:12px}
+.admin-page .entry{flex-wrap:wrap}
+.admin-page .previews{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.admin-page .preview[data-photo-row]{width:auto;display:flex;flex-flow:column;align-items:stretch;padding:10px;border:1px solid #d5cec2;cursor:grab}
+.admin-page .preview[data-photo-row] img{width:100%;height:130px;object-fit:contain}
+.admin-page .section-editor>button,.admin-page .preview>button{margin:3px}
+#import-result{white-space:pre-line}

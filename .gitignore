@@ -1,3 +1,6 @@
-forma.html
+storage/
+production-data/
+.env
+*.sqlite*
+*.zip
 node_modules/
-__pycache__/
